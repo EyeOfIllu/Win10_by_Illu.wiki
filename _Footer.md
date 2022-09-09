@@ -1,5 +1,6 @@
 Do wdrozenia:
 Z Terabyte.Tweaker.bat:
+`
 ::Priority
 reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games" /v "GPU Priority" /t REG_DWORD /d "8" /f >nul 2>&1
 reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games" /v "Priority" /t REG_DWORD /d "6" /f >nul 2>&1
@@ -20,13 +21,14 @@ reg add "HKLM\SYSTEM\CurrentControlSet\Services\Dnscache\Parameters" /v "CacheHa
 reg add "HKLM\SYSTEM\CurrentControlSet\Services\Dnscache\Parameters" /v "CacheHashTableSize" /t REG_DWORD /d "180" /f >nul 2>&1
 reg add "HKLM\SYSTEM\CurrentControlSet\Services\Dnscache\Parameters" /v "MaxCacheEntryTtlLimit" /t REG_DWORD /d "fa00" /f >nul 2>&1
 reg add "HKLM\SYSTEM\CurrentControlSet\Services\Dnscache\Parameters" /v "MaxSOACacheEntryTtlLimit" /t REG_DWORD /d "12d" /f >nul 2>&1
-Moze usunac PerfLogs z C:\?
-Wylaczyc ekran blokady w Ustawienia w NTLite
-W skrypcie do instalacji GuestAddiction:
-dodac automatyczne wylaczanie Windows Defender i Windows Update
-zmienic timeout na start /wait 
-Cos sie psuje w pliku Wlasne usprawnienia, dokladnie to sie dzieje:
-Cos nie dziala wylaczony UAC bo pyta o zgode i ma ustawiony najwyzszy wskaznik na suwaku
-Psuje chyba Microsoft Store, bo po wprowadzeniu zmian nie mozna sie zalogowac. Naprawione przez sc config wlidsvc start= demand i net start wlidsvc
-Ustawienia:
-Wlacz polaczenia powiazane
+`
+* Moze usunac PerfLogs z C:\?
+* Wylaczyc ekran blokady w Ustawienia w NTLite
+* W skrypcie do instalacji GuestAddiction:
+* dodac automatyczne wylaczanie Windows Defender i Windows Update
+* zmienic timeout na start /wait 
+* Cos sie psuje w pliku Wlasne usprawnienia, dokladnie to sie dzieje:
+* Cos nie dziala wylaczony UAC bo pyta o zgode i ma ustawiony najwyzszy wskaznik na suwaku
+* Psuje chyba Microsoft Store, bo po wprowadzeniu zmian nie mozna sie zalogowac. Naprawione przez sc config wlidsvc start= demand i net start wlidsvc
+* Ustawienia:
+* Wlacz polaczenia powiazane
