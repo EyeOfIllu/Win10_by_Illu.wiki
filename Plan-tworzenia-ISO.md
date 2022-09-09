@@ -1,7 +1,7 @@
 1. Wybierz ISO, ktore bedzie edytowane. 
 2. Wypakuj pliki z niego
 3. Otworz dokument ISO by Illu Changelog i spisuj wszystkie zmiany
-4. Wprowadz do niego odpowiednie pliki. Dla moich modyfikacji jest to folder \$OEM$\$1\Mods for 10 by Illu i $OEM$\$1\Install Guest Additions.bat. Mozna takze wprowadzic plik autounattend.xml z poprzedniej modyfikacji bo nie bedzie sie pewnie roznil.
+4. Wprowadz do niego odpowiednie pliki. Dla moich modyfikacji jest to folder $OEM$\$1\Mods for 10 by Illu i $OEM$\$1\Install Guest Additions.bat. Mozna takze wprowadzic plik autounattend.xml z poprzedniej modyfikacji bo nie bedzie sie pewnie roznil.
 5. Wprowadz caly folder do NTLite
 6. Zamontuj system ktory chcesz edytowac
 7. Przejsc do wypakowywanych plikow systemu ktory wybrales i wklej tam plik hosts. Zamknij wszystkie otwarte foldery dotyczace tej lokalizacji.
