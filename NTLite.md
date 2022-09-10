@@ -26,3 +26,4 @@ Chyba nie ma tej funkcji
 
 Mozna dodawanie wpisow do pliku hosts zrealizowac przy pomocy batcha wpisanego na przyklad do pliku Dodatki po instalacyjne.bat ktory odpala sie przy pomocy wpisu w autounattend.xml: FirstLogonCommands>SynchronousCommand>CommandLine>Dodatki poinstalacyjne.bat.
 
+Opcja: Nie zachowuj informacji ... oznacza chyba ze plik xml nie bedzie zapisywany w pliku iso.
