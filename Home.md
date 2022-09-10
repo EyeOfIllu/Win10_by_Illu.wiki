@@ -1,6 +1,6 @@
-Witaj na Wikipedii dotyczacej projektu Win10 by Illu!
+#Witaj na Wikipedii dotyczacej projektu Win10 by Illu!
 
-Objasnienia:
+#Objasnienia:
 Kazdy tworzony plik ISO ma swoja nazwe, a takze kazdy obraz ma swoja nazwe tworzona na podstawie takiej reguly:
 
 Win10 $1 $2 by Illu
