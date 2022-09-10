@@ -21,7 +21,8 @@ Wylacza pytania podczas instalacji dotyczace personalizacji reklam, wysylania da
 
 Usunac ikone poczty z paska. Rozwiazanie: Usunac poczte. 
 Usuniecie ikon Microsoft Store i poczty z paska statusu
- 
+![unnamed](https://user-images.githubusercontent.com/52331017/189496741-a224f79c-dc88-4836-9857-6a8df08d7b39.png)
 Chyba nie ma tej funkcji 
 
 Mozna dodawanie wpisow do pliku hosts zrealizowac przy pomocy batcha wpisanego na przyklad do pliku Dodatki po instalacyjne.bat ktory odpala sie przy pomocy wpisu w autounattend.xml: FirstLogonCommands>SynchronousCommand>CommandLine>Dodatki poinstalacyjne.bat.
+
