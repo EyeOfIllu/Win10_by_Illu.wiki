@@ -1,6 +1,5 @@
-* [Strona główna](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Strona-g%C5%82%C3%B3wna)
-  * [Objasnienia](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Strona-g%C5%82%C3%B3wna#objasnienia)
-  * [Nazewnictwo](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Strona-g%C5%82%C3%B3wna#nazewnictwo)
+* [Strona główna](https://github.com/EyeOfIllu/Win10_by_Illu/wiki)
+  * [Objasnienia](https://github.com/EyeOfIllu/Win10_by_Illu/wiki#objasnienia)
 * [Plan tworzenia ISO](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Plan-tworzenia-ISO)
 * [Do sprawdzenia po stworzeniu ISO](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Do-sprawdzenia-po-stworzeniu-ISO)
 * [Zródła modyfikacji](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Zr%C3%B3d%C5%82a-modyfikacji)
