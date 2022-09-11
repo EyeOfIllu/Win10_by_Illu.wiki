@@ -3,6 +3,9 @@
 Dluzszy opis projektu
 
 # Objasnienia
+### Instalacja
+W przypadku moich systemow operacyjnych jest mozliwosc instalacji zarowno w trybie UEFI jak i Legacy. Jednak zalecam uzywania trybu UEFI na nowszym sprzecie, aby przyspieszyc uruchamianie systemu. 
+
 ### Nazewnictwo
 Kazdy tworzony plik ISO ma swoja nazwe, a takze kazdy obraz ma swoja nazwe tworzona na podstawie takiej reguly:
 
