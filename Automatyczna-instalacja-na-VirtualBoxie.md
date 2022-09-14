@@ -1,0 +1,1 @@
+Jest mozliwosci automatycznej instalacji w wirtualnej maszynie goszczacej na oprogramowaniu Oracle VirtualBox. Sa pewnie niuanse, ktore moga doprowadzic do albo rozbieznosci z wersjami Guest Additions, albo z potrzeba jednej interakcji po juz instalacji systemu. 
