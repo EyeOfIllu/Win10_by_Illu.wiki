@@ -1,3 +1,9 @@
+W folderze Mods 10 by Illu sa zawarte programy firmy trzecich takie jak:
+* Windows Update Blocker - https://www.sordum.org/ 
+* Defender Control - https://www.sordum.org/
+* PatchMyPC - https://patchmypc.com/
+* Visual C++ Runtimes - https://docs.microsoft.com/pl-pl/cpp/windows/latest-supported-vc-redist?view=msvc-170
+
 How to create an automated Windows 10 installation disk:
 https://sites.google.com/site/ntliteautomatedwindows10/
 
