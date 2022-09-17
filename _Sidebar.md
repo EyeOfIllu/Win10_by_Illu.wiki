@@ -2,7 +2,7 @@
   * [Objasnienia](https://github.com/EyeOfIllu/Win10_by_Illu/wiki#objasnienia)
 * [Plan tworzenia ISO](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Plan-tworzenia-ISO)
 * [Do sprawdzenia po stworzeniu ISO](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Do-sprawdzenia-po-stworzeniu-ISO)
-* [Zródła modyfikacji](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Zr%C3%B3d%C5%82a-modyfikacji)
+* [Źródła i podwaliny modyfikacji](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/%C5%B9r%C3%B3d%C5%82a-i-podwaliny-modyfikacji)
 * [Automatyczna instalacja na VirtualBoxie](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/Automatyczna-instalacja-na-VirtualBoxie)
 * [NTLite](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/NTLite)
   * [Objasnienia](https://github.com/EyeOfIllu/Win10_by_Illu/wiki/NTLite#objasnienia)
