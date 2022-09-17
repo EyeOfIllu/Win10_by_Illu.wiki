@@ -1,3 +1,5 @@
+Bazowe obrazy ISO pochodza ze strony https://basewin.pl/, a one pochodza z Microsoft Developer Network
+
 W folderze Mods 10 by Illu sa zawarte programy firmy trzecich takie jak:
 * Windows Update Blocker - https://www.sordum.org/ 
 * Defender Control - https://www.sordum.org/
