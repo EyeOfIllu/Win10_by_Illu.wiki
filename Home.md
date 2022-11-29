@@ -1,5 +1,5 @@
 # Witaj na Wikipedii dotyczacej projektu Win10 by Illu!
-<-- Dluzszy opis projektu --> 
+[//]: <> (Dluzszy opis projektu)
 Chcę stworzyć systemy jak najbardziej zoptymalizowane, zautomatyzowane i chroniące prywatności przy jak najmniejszej stracie funkcjonalności, skierowany do typowych użytkowników komputerów z systemem od firmy Microsoft.
 
 # Objasnienia
